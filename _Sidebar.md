@@ -8,4 +8,4 @@
 
 ![](https://camo.githubusercontent.com/af80791bc816d2b1bfe2f611ec6efb73457b6b49/687474703a2f2f692e696d6775722e636f6d2f787564697778302e706e67) Жажда
 
-🎒 Снаряжение
+[🎒 Снаряжение](https://github.com/SoSeDiK/ASurvival/wiki/Снаряжение)
