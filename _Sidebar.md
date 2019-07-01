@@ -2,7 +2,7 @@
 
 [🕷 Мобы](https://github.com/SoSeDiK/ASurvival/wiki/Список-мобов)
 
-🎁 Предметы
+[🎁 Предметы](https://github.com/SoSeDiK/ASurvival/wiki/Предметы)
 
 <details><summary>Болезни</summary>
 
