@@ -16,7 +16,7 @@
 <details><summary>Дополнительно</summary>
 
 - [🎒 Снаряжение](https://github.com/SoSeDiK/ASurvival/wiki/Снаряжение)
-- [🏃‍♂️ Перемещение по карте](https://github.com/SoSeDiK/ASurvival/wiki/Передвижение-по-карте)
+- [🏃‍♂️ Перемещение по карте](https://github.com/SoSeDiK/ASurvival/wiki/Перемещение-по-карте)
 - ToDo: [Перерождение](https://github.com/SoSeDiK/ASurvival/wiki/Перерождение)
 - ToDo: [Рыболовля](https://github.com/SoSeDiK/ASurvival/wiki/Рыболовля)
 - [Приятные мелочи](https://github.com/SoSeDiK/ASurvival/wiki/Приятные-мелочи)
