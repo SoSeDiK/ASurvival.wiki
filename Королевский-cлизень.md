@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/fVtmngv.png" width="128">
+[[img/item/king_slime.svg|height=128px]]
 
 #### Использование
 - Призывает **Короля слизней**, если соблюдены условия:
