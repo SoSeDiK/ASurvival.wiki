@@ -1,0 +1,2 @@
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/07/Crafting_Table_JE4.png" width="16"> Верстак
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2a/Snowball_JE3_BE3.png" width="16"> Снежок
