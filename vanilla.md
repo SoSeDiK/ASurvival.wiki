@@ -3,3 +3,4 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/11/Snow_JE2_BE2.png" width="16"> Слой снега
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/29/Stone_JE4_BE2.png" width="16"> Камень
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Ender_Pearl.png" width="16"> Эндер-жемчуг
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Purpur_Block_JE2_BE2.png" width="16"> Пурпур
