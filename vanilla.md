@@ -38,4 +38,3 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/76/Oak_Leaves_TextureUpdate.png" width="16"> Дубовая листва
 <img src="https://gamepedia.cursecdn.com/minecraft_ru_gamepedia/8/8c/Сухой_куст.png" width="16"> Мёртвый куст
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/13/Player_Head.png" width="16"> Голова игрока
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/07/Crafting_Table_JE4.png" width="16"> Верстак
