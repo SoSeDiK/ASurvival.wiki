@@ -1,4 +1,5 @@
 [[img/mob/king_slime.png|width=128px]]
+
 ###### Характеристики:
 **[[img/icon/health.svg|width=16px]] 450
 [[img/icon/m_damage.svg|width=16px]] 12
