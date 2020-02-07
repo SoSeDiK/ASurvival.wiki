@@ -1,7 +1,6 @@
 [[img/item/king_slime.svg|height=128px]]
 
 #### Использование
-- Призывает **Короля слизней**, если соблюдены условия:
-  - [x] Применён на <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png?version=de74d4eda18c5e71a0adb311b883ab86" width="16"> **Блоке слизи**.
+- Призывает [[[img/mob/king_slime.png|width=16px]] **Короля cлизней**](https://github.com/SoSeDiK/ASurvival/wiki/Король-cлизней) при соблюдении условий:
+  - [x] Применён на <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png" width="16"> **Блоке слизи**.
   - [x] Болотный биом.
-  - [x] *Кровавая Луна.*
