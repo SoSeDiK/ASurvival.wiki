@@ -17,3 +17,4 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Spider_Eye.png" width="16"> Паучий глаз
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Experience_Orb.gif" width="16"> Опыт
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/10/Phantom_Membrane.png" width="16"> Мембрана фантома
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/67/Bee_Nest_Honey_JE1_BE1.png" width="16"> Пчелиное гнездо
