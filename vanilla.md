@@ -9,7 +9,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/7e/Granite_JE2_BE2.png" width="16"> Гранит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/eb/Sandstone_JE6_BE2.png" width="16"> Песчаник
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Red_Sandstone_JE4_BE2.png" width="16"> Красный песчаник
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f1/Cracked_Stone_Bricks_JE3_BE2.png" width="16"> Потрескавшиеся каменные кирпичи
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f1/Cracked_Stone_Bricks_JE3_BE2.png" width="16"> Потрескавшийся каменный кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Ender_Pearl.png" width="16"> Эндер-жемчуг
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Purpur_Block_JE2_BE2.png" width="16"> Пурпур
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png" width="16"> Блок слизи
