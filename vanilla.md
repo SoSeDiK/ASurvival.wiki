@@ -80,3 +80,5 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4b/Mossy_Stone_Brick_Slab_Revision_2.png" width="16"> Замшелая плита из каменного кирпича
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/86/Stone_Brick_Stairs.png" width="16"> Ступеньки из каменного кирпича
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/90/Mossy_Stone_Brick_Stairs.png" width="16"> Замшелые ступеньки из каменного кирпича
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/27/Grass_JE3_BE2.png" width="16"> Трава
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Fern_JE2_BE2.png" width="16"> Папоротник
