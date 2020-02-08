@@ -42,3 +42,6 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/99/Obsidian_JE3_BE2.png" width="16"> Обсидиан
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Carved_Pumpkin_JE3_BE2.png" width="16"> Вырезанная тыква
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/ae/Gunpowder.png" width="16"> Порох
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5d/Arrow_%28Item%29.png" width="16"> Стрела
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/8f/Spectral_Arrow_%28Item%29_JE2_CE2.png" width="16"> Спектральная стрела
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d2/Arrow_of_Regeneration_Revision_1.png" width="16"> Стрела регенерации
