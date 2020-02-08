@@ -41,3 +41,4 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/44/Grass_Block_Revision_6.png" width="16"> Блок травы
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/99/Obsidian_JE3_BE2.png" width="16"> Обсидиан
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Carved_Pumpkin_JE3_BE2.png" width="16"> Вырезанная тыква
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/ae/Gunpowder.png" width="16"> Порох
