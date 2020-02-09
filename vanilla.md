@@ -83,3 +83,5 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0b/Chiseled_Stone_Bricks_JE3_BE2.png" width="16"> Резной каменный кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/27/Grass_JE3_BE2.png" width="16"> Трава
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Fern_JE2_BE2.png" width="16"> Папоротник
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2c/Bone.png" width="16"> Кость
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
