@@ -14,6 +14,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Purpur_Block_JE2_BE2.png" width="16"> Пурпур
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png" width="16"> Блок слизи
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/16/Slimeball.png" width="16"> Сгусток слизи
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/28/Raw_Porkchop.png" width="16"> Свинина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1e/Cooked_Porkchop.png" width="16"> Жареная свинина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d7/Nether_Wart_Seed.png" width="16"> Нарост из Незера
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/14/Magma_Cream.png" width="16"> Сгусток магмы
