@@ -87,3 +87,9 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2c/Bone.png" width="16"> Кость
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cc/Barrier.png" width="16"> Барьер
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/ca/Saddle.png" width="16"> Седло
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Carrot.png" width="16"> Морковь
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Carrot_on_a_Stick.png" width="16"> Удочка с морковкой
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c2/Potato.png" width="16"> Картофель
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/56/Beetroot.png" width="16"> Свёкла
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3d/Leather.png" width="16"> Кожа
