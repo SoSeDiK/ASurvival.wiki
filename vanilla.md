@@ -85,3 +85,4 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Fern_JE2_BE2.png" width="16"> Папоротник
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2c/Bone.png" width="16"> Кость
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cc/Barrier.png" width="16"> Барьер
