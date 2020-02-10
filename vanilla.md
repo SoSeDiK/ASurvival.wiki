@@ -93,3 +93,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c2/Potato.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/56/Beetroot.png" width="16"> Свёкла
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3d/Leather.png" width="16"> Кожа
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/dd/Anvil.png" width="16"> Наковальня
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f3/Book.png" width="16"> Книга
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/ba/Book_and_Quill.png" width="16"> Книга с пером
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1d/Written_Book.png" width="16"> Написанная книга
