@@ -51,6 +51,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/62/Dirt_JE2_BE1.png" width="16"> Земля
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Coarse_Dirt_JE1_BE1.png" width="16"> Каменистая земля
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/94/Podzol_JE2_BE2.png" width="16"> Подзол
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a0/Grass_Path_JE2_BE2.png" width="16"> Тропа
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c7/Gravel_Revision_5.png" width="16"> Гравий
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/b0/Sand_JE5_BE2.png" width="16"> Песок
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Red_Sandstone_JE4_BE2.png" width="16"> Красный песок
