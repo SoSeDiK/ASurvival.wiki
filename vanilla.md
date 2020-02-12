@@ -36,7 +36,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/74/Splash_Water_Bottle.png" width="16"> Взрывная бутылочка воды
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Lava.gif" width="16"> Лава
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a5/Fire.gif" width="16"> Огонь
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a2/Clay.png" width="16"> Глина
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/42/Clay_JE2_BE2.png" width="16"> Глина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/53/Brick_TextureUpdate.png" width="16"> Кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/ba/Oak_Log_Axis_Y_Revision_5.png" width="16"> Дубовое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4f/Charcoal.png" width="16"> Древесный уголь
