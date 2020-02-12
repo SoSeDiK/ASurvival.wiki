@@ -98,3 +98,9 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f3/Book.png" width="16"> Книга
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/ba/Book_and_Quill.png" width="16"> Книга с пером
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1d/Written_Book.png" width="16"> Написанная книга
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/85/Stripped_Oak_Log_Axis_Y_Revision_2.png" width="16"> Обтёсанное дубовое бревно
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/73/Stripped_Spruce_Log_Axis_Y_Revision_2.png" width="16"> Обтёсанное еловое бревно
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a3/Stripped_Birch_Log_Axis_Y_Revision_2.png" width="16"> Обтёсанное берёзовое бревно
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c6/Stripped_Jungle_Log_Axis_Y_Revision_4.png" width="16"> Обтёсанное бревно тропического дерева
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9a/Stripped_Acacia_Log_Axis_Y_Revision_2.png" width="16"> Обтёсанное акациевое бревно
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1e/Stripped_Dark_Oak_Log_Axis_Y_Revision_2.png" width="16"> Обтёсанное бревно тёмного дуба
