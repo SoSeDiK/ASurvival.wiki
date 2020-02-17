@@ -10,7 +10,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/eb/Sandstone_JE6_BE2.png" width="16"> Песчаник
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Red_Sandstone_JE4_BE2.png" width="16"> Красный песчаник
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f1/Cracked_Stone_Bricks_JE3_BE2.png" width="16"> Потрескавшийся каменный кирпич
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Ender_Pearl.png" width="16"> Эндер-жемчуг
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4c/Ender_Pearl_JE2_BE2.png" width="16"> Эндер-жемчуг
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Purpur_Block_JE2_BE2.png" width="16"> Пурпур
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png" width="16"> Блок слизи
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/16/Slimeball.png" width="16"> Сгусток слизи
@@ -27,7 +27,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Experience_Orb.gif" width="16"> Опыт
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/10/Phantom_Membrane.png" width="16"> Мембрана фантома
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/67/Bee_Nest_Honey_JE1_BE1.png" width="16"> Пчелиное гнездо
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3c/Blaze_Rod.png" width="16"> Огненный стержень
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/87/Blaze_Rod_JE1_BE1.png" width="16"> Огненный стержень
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/dc/Glowstone_Dust.png" width="16"> Светокаменная пыль
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3b/Fire_Charge_JE2_BE2.png" width="16"> Огненный снаряд
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/68/Bedrock_JE2_BE2.png" width="16"> Бедрок
@@ -85,7 +85,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0b/Chiseled_Stone_Bricks_JE3_BE2.png" width="16"> Резной каменный кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/27/Grass_JE3_BE2.png" width="16"> Трава
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Fern_JE2_BE2.png" width="16"> Папоротник
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2c/Bone.png" width="16"> Кость
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3a/Bone_JE3_BE2.png" width="16"> Кость
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cc/Barrier.png" width="16"> Барьер
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/ca/Saddle.png" width="16"> Седло
