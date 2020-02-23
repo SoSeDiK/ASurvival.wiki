@@ -62,7 +62,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5d/Arrow_%28Item%29.png" width="16"> Стрела
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/8f/Spectral_Arrow_%28Item%29_JE2_CE2.png" width="16"> Спектральная стрела
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d2/Arrow_of_Regeneration_Revision_1.png" width="16"> Стрела регенерации
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/74/Armor_Stand_%28item%29.png" width="16"> Стойка для брони
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/71/Armor_Stand_%28item%29_JE2_BE2.png" width="16"> Стойка для брони
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/64/Prismarine_Shard.png" width="16"> Осколок призмарина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/ab/Prismarine_Crystals.png" width="16"> Кристалл призмарина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/eb/Raw_Cod.png" width="16"> Сырая треска
