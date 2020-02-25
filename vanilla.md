@@ -21,7 +21,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/02/Netherrack_JE4_BE2.png" width="16"> Незерит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Magma_Block_JE2_BE2.gif" width="16"> Магма
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/8f/Ghast_Tear.png" width="16"> Слеза гаста
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/52/Bucket.png" width="16"> Ведро
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/fc/Bucket_JE2_BE2.png" width="16"> Ведро
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a0/String.png" width="16"> Нить
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Spider_Eye.png" width="16"> Паучий глаз
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Experience_Orb.gif" width="16"> Опыт
@@ -89,7 +89,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cc/Barrier.png" width="16"> Барьер
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/ca/Saddle.png" width="16"> Седло
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Carrot.png" width="16"> Морковь
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4e/Carrot_JE3_BE2.png" width="16"> Морковь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Carrot_on_a_Stick.png" width="16"> Удочка с морковкой
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c2/Potato.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/56/Beetroot.png" width="16"> Свёкла
