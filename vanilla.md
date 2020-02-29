@@ -39,11 +39,11 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/42/Clay_JE2_BE2.png" width="16"> Глина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/53/Brick_TextureUpdate.png" width="16"> Кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="16"> Дубовое бревно
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4f/Charcoal.png" width="16"> Древесный уголь
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Charcoal_JE3_BE3.png" width="16"> Древесный уголь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Potato_TextureUpdate.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/11/Baked_Potato.png" width="16"> Печёный картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/20/TNT_Revision_2.png" width="16"> Динамит
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2e/Flint.png" width="16"> Кремень
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Flint_JE2_BE2.png" width="16"> Кремень
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/76/Oak_Leaves_TextureUpdate.png" width="16"> Дубовая листва
 <img src="https://gamepedia.cursecdn.com/minecraft_ru_gamepedia/8/8c/Сухой_куст.png" width="16"> Мёртвый куст
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/13/Player_Head.png" width="16"> Голова игрока
