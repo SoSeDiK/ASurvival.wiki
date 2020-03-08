@@ -16,7 +16,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/16/Slimeball.png" width="16"> Сгусток слизи
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/28/Raw_Porkchop.png" width="16"> Свинина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1e/Cooked_Porkchop.png" width="16"> Жареная свинина
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d7/Nether_Wart_Seed.png" width="16"> Нарост из Незера
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/68/Nether_Wart_%28item%29_JE1_BE1.png" width="16"> Нарост из Незера
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/14/Magma_Cream.png" width="16"> Сгусток магмы
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/02/Netherrack_JE4_BE2.png" width="16"> Незерит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Magma_Block_JE2_BE2.gif" width="16"> Магма
@@ -52,7 +52,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Coarse_Dirt_JE1_BE1.png" width="16"> Каменистая земля
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/94/Podzol_JE2_BE2.png" width="16"> Подзол
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a0/Grass_Path_JE2_BE2.png" width="16"> Тропа
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c7/Gravel_Revision_5.png" width="16"> Гравий
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/73/Gravel_JE5_BE3.png" width="16"> Гравий
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/b0/Sand_JE5_BE2.png" width="16"> Песок
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Red_Sandstone_JE4_BE2.png" width="16"> Красный песок
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/6d/Soul_Sand_JE2_BE2.png" width="16"> Песок душ
