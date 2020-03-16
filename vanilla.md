@@ -16,11 +16,11 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/16/Slimeball.png" width="16"> Сгусток слизи
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/28/Raw_Porkchop.png" width="16"> Свинина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1e/Cooked_Porkchop.png" width="16"> Жареная свинина
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/68/Nether_Wart_%28item%29_JE1_BE1.png" width="16"> Нарост из Незера
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1d/Nether_Wart_%28Item%29_JE1_BE1.png" width="16"> Нарост из Незера
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/14/Magma_Cream.png" width="16"> Сгусток магмы
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/02/Netherrack_JE4_BE2.png" width="16"> Незерит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Magma_Block_JE2_BE2.gif" width="16"> Магма
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/8f/Ghast_Tear.png" width="16"> Слеза гаста
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Ghast_Tear_JE2_BE2.png" width="16"> Слеза гаста
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/fc/Bucket_JE2_BE2.png" width="16"> Ведро
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a0/String.png" width="16"> Нить
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Spider_Eye.png" width="16"> Паучий глаз
@@ -28,11 +28,11 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/10/Phantom_Membrane.png" width="16"> Мембрана фантома
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/67/Bee_Nest_Honey_JE1_BE1.png" width="16"> Пчелиное гнездо
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/87/Blaze_Rod_JE1_BE1.png" width="16"> Огненный стержень
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/dc/Glowstone_Dust.png" width="16"> Светокаменная пыль
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/25/Glowstone_Dust_JE2_BE2.png" width="16"> Светокаменная пыль
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3b/Fire_Charge_JE2_BE2.png" width="16"> Огненный снаряд
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/68/Bedrock_JE2_BE2.png" width="16"> Бедрок
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/25/Water_%28animated%29.png" width="16"> Вода
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d3/Water_Bucket.png" width="16"> Ведро воды
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/dc/Water_Bucket_JE2_BE2.png" width="16"> Ведро воды
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/74/Splash_Water_Bottle.png" width="16"> Взрывная бутылочка воды
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Lava.gif" width="16"> Лава
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a5/Fire.gif" width="16"> Огонь
@@ -42,7 +42,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Charcoal_JE3_BE3.png" width="16"> Древесный уголь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Potato_TextureUpdate.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/11/Baked_Potato.png" width="16"> Печёный картофель
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/20/TNT_Revision_2.png" width="16"> Динамит
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/TNT_JE2_BE2.png" width="16"> Динамит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Flint_JE2_BE2.png" width="16"> Кремень
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/76/Oak_Leaves_TextureUpdate.png" width="16"> Дубовая листва
 <img src="https://gamepedia.cursecdn.com/minecraft_ru_gamepedia/8/8c/Сухой_куст.png" width="16"> Мёртвый куст
@@ -58,9 +58,9 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/6d/Soul_Sand_JE2_BE2.png" width="16"> Песок душ
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/99/Obsidian_JE3_BE2.png" width="16"> Обсидиан
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Carved_Pumpkin_JE3_BE2.png" width="16"> Вырезанная тыква
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/ae/Gunpowder.png" width="16"> Порох
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/40/Gunpowder_JE2_BE2.png" width="16"> Порох
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5d/Arrow_%28Item%29.png" width="16"> Стрела
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/8/8f/Spectral_Arrow_%28Item%29_JE2_CE2.png" width="16"> Спектральная стрела
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/97/Spectral_Arrow_%28Item%29_JE2.png" width="16"> Спектральная стрела
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d2/Arrow_of_Regeneration_Revision_1.png" width="16"> Стрела регенерации
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/71/Armor_Stand_%28item%29_JE2_BE2.png" width="16"> Стойка для брони
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/64/Prismarine_Shard.png" width="16"> Осколок призмарина
