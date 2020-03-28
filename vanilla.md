@@ -104,3 +104,4 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f6/Stripped_Jungle_Log_Axis_Y_JE3.png" width="16"> Обтёсанное бревно тропического дерева
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/49/Stripped_Acacia_Log_Axis_Y_JE2_BE2.png" width="16"> Обтёсанное акациевое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Stripped_Dark_Oak_Log_Axis_Y_JE2.png" width="16"> Обтёсанное бревно тёмного дуба
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e3/Rotten_Flesh_JE2_BE2.png" width="16"> Гнилая плоть
