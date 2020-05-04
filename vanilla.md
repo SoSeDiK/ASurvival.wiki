@@ -14,8 +14,8 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d1/Purpur_Block_JE2_BE2.png" width="16"> Пурпур
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/57/Slime_Block_TextureUpdate.png" width="16"> Блок слизи
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d0/Slimeball_JE2_BE2.png" width="16"> Сгусток слизи
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/28/Raw_Porkchop.png" width="16"> Свинина
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1e/Cooked_Porkchop.png" width="16"> Жареная свинина
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e0/Raw_Porkchop_JE3_BE3.png" width="16"> Свинина
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/ee/Cooked_Porkchop_JE4_BE3.png" width="16"> Жареная свинина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1d/Nether_Wart_%28Item%29_JE1_BE1.png" width="16"> Нарост из Незера
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Magma_Cream_JE2_BE2.png" width="16"> Сгусток магмы
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/02/Netherrack_JE4_BE2.png" width="16"> Незерит
@@ -23,7 +23,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Ghast_Tear_JE2_BE2.png" width="16"> Слеза гаста
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/fc/Bucket_JE2_BE2.png" width="16"> Ведро
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a0/String.png" width="16"> Нить
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Spider_Eye.png" width="16"> Паучий глаз
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1a/Spider_Eye_JE2_BE2.png" width="16"> Паучий глаз
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Experience_Orb.gif" width="16"> Опыт
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5c/Phantom_Membrane_JE2_BE2.png" width="16"> Мембрана фантома
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/67/Bee_Nest_Honey_JE1_BE1.png" width="16"> Пчелиное гнездо
@@ -41,13 +41,13 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="16"> Дубовое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Charcoal_JE3_BE3.png" width="16"> Древесный уголь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Potato_TextureUpdate.png" width="16"> Картофель
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/11/Baked_Potato.png" width="16"> Печёный картофель
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e0/Baked_Potato_JE4_BE2.png" width="16"> Печёный картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/TNT_JE2_BE2.png" width="16"> Динамит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Flint_JE2_BE2.png" width="16"> Кремень
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/76/Oak_Leaves_TextureUpdate.png" width="16"> Дубовая листва
 <img src="https://gamepedia.cursecdn.com/minecraft_ru_gamepedia/8/8c/Сухой_куст.png" width="16"> Мёртвый куст
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/13/Player_Head.png" width="16"> Голова игрока
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/44/Grass_Block_Revision_6.png" width="16"> Дёрн
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/6a/Grass_Block_JE6_BE5.png" width="16"> Дёрн
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/62/Dirt_JE2_BE1.png" width="16"> Земля
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d8/Coarse_Dirt_JE1_BE1.png" width="16"> Каменистая земля
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/94/Podzol_JE2_BE2.png" width="16"> Подзол
@@ -65,9 +65,9 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/71/Armor_Stand_%28item%29_JE2_BE2.png" width="16"> Стойка для брони
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/ac/Prismarine_Shard_JE2_BE2.png" width="16"> Осколок призмарина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e3/Prismarine_Crystals_JE2_BE2.png" width="16"> Кристалл призмарина
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/eb/Raw_Cod.png" width="16"> Сырая треска
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/78/Cooked_Cod.png" width="16"> Жареная треска
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2b/Wheat_Seeds.png" width="16"> Семена пшеницы
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/ef/Raw_Cod_JE4_BE2.png" width="16"> Сырая треска
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/53/Cooked_Cod_JE4_BE3.png" width="16"> Жареная треска
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/33/Wheat_Seeds_JE1_BE1.png" width="16"> Семена пшеницы
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/b7/Cobblestone_Wall.png" width="16"> Булыжная ограда
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/79/Mossy_Cobblestone_Wall.png" width="16"> Замшелая булыжная ограда
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/97/Cobblestone_Slab_Revision_4.png" width="16"> Булыжная плита
@@ -91,7 +91,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/ca/Saddle.png" width="16"> Седло
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4e/Carrot_JE3_BE2.png" width="16"> Морковь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Carrot_on_a_Stick.png" width="16"> Удочка с морковкой
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c2/Potato.png" width="16"> Картофель
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c1/Potato_JE3_BE2.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/56/Beetroot.png" width="16"> Свёкла
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/6d/Leather_JE2_BE2.png" width="16"> Кожа
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Anvil_JE2_BE2.png" width="16"> Наковальня
