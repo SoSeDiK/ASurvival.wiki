@@ -37,10 +37,10 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Lava.gif" width="16"> Лава
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a5/Fire.gif" width="16"> Огонь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/42/Clay_JE2_BE2.png" width="16"> Глина
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/53/Brick_TextureUpdate.png" width="16"> Кирпич
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/32/Brick_JE2_BE2.png" width="16"> Кирпич
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="16"> Дубовое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Charcoal_JE3_BE3.png" width="16"> Древесный уголь
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Potato_TextureUpdate.png" width="16"> Картофель
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c1/Potato_JE3_BE2.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e0/Baked_Potato_JE4_BE2.png" width="16"> Печёный картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/TNT_JE2_BE2.png" width="16"> Динамит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Flint_JE2_BE2.png" width="16"> Кремень
@@ -87,16 +87,15 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c3/Fern_JE2_BE2.png" width="16"> Папоротник
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/3a/Bone_JE3_BE2.png" width="16"> Кость
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/9c/Skeleton_Skull.png" width="16"> Череп
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cc/Barrier.png" width="16"> Барьер
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/98/Barrier_JE2_BE2.png" width="16"> Барьер
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/ca/Saddle.png" width="16"> Седло
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/4e/Carrot_JE3_BE2.png" width="16"> Морковь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/47/Carrot_on_a_Stick.png" width="16"> Удочка с морковкой
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c1/Potato_JE3_BE2.png" width="16"> Картофель
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/56/Beetroot.png" width="16"> Свёкла
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/12/Beetroot_JE2_BE2.png" width="16"> Свёкла
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/6/6d/Leather_JE2_BE2.png" width="16"> Кожа
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/38/Anvil_JE2_BE2.png" width="16"> Наковальня
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/f/f3/Book.png" width="16"> Книга
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/ba/Book_and_Quill.png" width="16"> Книга с пером
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/50/Book_JE2_BE2.png" width="16"> Книга
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e9/Book_and_Quill_JE2_BE2.png" width="16"> Книга с пером
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/1d/Written_Book.png" width="16"> Написанная книга
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/08/Stripped_Oak_Log_Axis_Y_JE2_BE2.png" width="16"> Обтёсанное дубовое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0f/Stripped_Spruce_Log_Axis_Y_JE2.png" width="16"> Обтёсанное еловое бревно
