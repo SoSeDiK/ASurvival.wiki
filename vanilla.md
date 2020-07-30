@@ -38,7 +38,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a5/Fire.gif" width="16"> Огонь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/42/Clay_JE2_BE2.png" width="16"> Глина
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/32/Brick_JE2_BE2.png" width="16"> Кирпич
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/43/Oak_Leaves_JE4.png" width="16"> Дубовое бревно
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="16"> Дубовое бревно
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/5a/Charcoal_JE3_BE3.png" width="16"> Древесный уголь
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c1/Potato_JE3_BE2.png" width="16"> Картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e0/Baked_Potato_JE4_BE2.png" width="16"> Печёный картофель
