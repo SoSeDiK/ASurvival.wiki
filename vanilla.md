@@ -44,7 +44,7 @@
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/e/e0/Baked_Potato_JE4_BE2.png" width="16"> Печёный картофель
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/TNT_JE2_BE2.png" width="16"> Динамит
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/aa/Flint_JE2_BE2.png" width="16"> Кремень
-<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/76/Oak_Leaves_TextureUpdate.png" width="16"> Дубовая листва
+<img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/4/43/Oak_Leaves_JE4.png" width="16"> Дубовая листва
 <img src="https://gamepedia.cursecdn.com/minecraft_ru_gamepedia/8/8c/Сухой_куст.png" width="16"> Мёртвый куст
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/1/13/Player_Head.png" width="16"> Голова игрока
 <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/2a/Grass_Block_JE8_BE5.png" width="16"> Дёрн
